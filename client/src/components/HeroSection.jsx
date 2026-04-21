@@ -72,7 +72,7 @@ const HeroSection = () => {
         >
           {/* WhatsApp Button */}
 <a
-  href="https://wa.me/919999999999?text=Hi%20Minions!%20I%20want%20to%20discuss%20a%20project"
+  href="https://wa.me/919479848556?text=Hi%20Minions!%20I%20want%20to%20discuss%20a%20project"
   target="_blank"
   rel="noopener noreferrer"
   className="flex w-full sm:w-auto items-center justify-center gap-3 px-8 py-5 mb-0 sm:mb-10 rounded-xl font-semibold text-sm text-white transition-all duration-300"

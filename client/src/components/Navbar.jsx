@@ -21,7 +21,7 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+      className={`fixed top-0 left-0 right-0 w-full overflow-x-hidden z-50 transition-all duration-500 will-change-transform ${
         scrolled
           ? "backdrop-blur-xl bg-[#0B0C12]/70 border-b border-white/5"
           : "bg-transparent"
@@ -52,7 +52,7 @@ const Navbar = () => {
 
           {/* CTA Button */}
           <a
-            href="https://wa.me/919999999999?text=Hi%20Minions!"
+            href="https://wa.me/919479848556?text=Hi%20Minions!%20I%20want%20to%20discuss%20a%20project"
             target="_blank"
             rel="noopener noreferrer"
             className="px-5 py-2 rounded-lg text-sm font-semibold text-white transition-all duration-300"
@@ -81,7 +81,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {menuOpen && (
-        <div className="md:hidden px-6 pb-6 pt-4 backdrop-blur-xl bg-[#0B0C12]/90 border-t border-white/5">
+        <div className="md:hidden w-full overflow-x-hidden px-6 pb-6 pt-4 backdrop-blur-xl bg-[#0B0C12]/90 border-t border-white/5">
 
           {navLinks.map((link) => (
             <a
@@ -96,7 +96,7 @@ const Navbar = () => {
 
           {/* Mobile CTA */}
           <a
-            href="https://wa.me/919999999999?text=Hi%20Minions!"
+            href="https://wa.me/919479848556?text=Hi%20Minions!%20I%20want%20to%20discuss%20a%20project"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setMenuOpen(false)}
